@@ -1,0 +1,6 @@
+{
+  "name": "Adaptive Traffic Signal Timing Using Edge Analytics",
+  "description": "Intelligent edge analytics traffic control system for a 4-way intersection dynamically optimizing green-light duration via descriptive, diagnostic, predictive, and prescriptive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
